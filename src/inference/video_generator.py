@@ -54,7 +54,7 @@ class VideoGenerator:
                 steps_offset=1,
                 clip_sample=False,
             )
-            pipe.enable_vae_slicing()
+            pipe.vae.enable_slicing()
             pipe.enable_model_cpu_offload()
             self._t2v_pipe = pipe
 
