@@ -1,5 +1,7 @@
 # Open-Source Video AI Pipeline (Google Colab T4)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/frogmakhillin-tech/video-ai-pipeline/blob/main/notebooks/colab_video_ai_single.ipynb)
+
 Проєкт для автоматичного збору відкритих фотографій, навчання власної **LoRA**-моделі на безкоштовних GPU-серверах (Google Colab T4 15 ГБ) та генерації відео у двох режимах:
 - **Text-to-Video (T2V)**: AnimateDiff + ваша навчена LoRA
 - **Image-to-Video (I2V)**: Stable Video Diffusion (з `cpu_offload` під 15 ГБ VRAM)
